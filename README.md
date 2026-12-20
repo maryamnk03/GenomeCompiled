@@ -12,7 +12,7 @@ I hope you find these posts useful. I’d be more than glad to receive your feed
 
 Feel free to open an issue or pull request, or reach out directly via **LinkedIn** or **email** (links below).
 
-- **LinkedIn:** [maryam-nekooei](https://www.linkedin.com/in/maryam-nekooei/)
+- **LinkedIn:** [maryam-nekooei](https://www.linkedin.com/in/maryam-nekooei-ab995822a)
 - **Email:** [maryamnekooei@math.uk.ac.ir](mailto:maryamnekooei@math.uk.ac.ir)
 
 P.S.: Yes, I'm hiding the email 12-year-old me created. 💀
